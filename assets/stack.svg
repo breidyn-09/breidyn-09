@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="165" viewBox="0 0 900 165" role="img" aria-label="My toolkit: Python, SQL Server, Git and Testing">
+ <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#17132f"/><stop offset="1" stop-color="#102940"/></linearGradient></defs>
+ <rect x=".75" y=".75" width="898.5" height="163.5" rx="16" fill="url(#bg)" stroke="#7264a5" stroke-width="1.5"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+ <text x="30" y="39" font-size="12" font-weight="bold" letter-spacing="3" fill="#a9d8f2">✧  MY TOOLKIT</text>
+ <g font-size="18" font-weight="bold">
+ <rect x="30" y="60" width="197" height="68" rx="12" fill="#2e2450" stroke="#c2a0fc"/>
+ <text x="47" y="88" fill="#e7d5ff" font-size="11" letter-spacing="1.5">01 / CODE</text><text x="47" y="111" fill="#fff">Python</text>
+ <rect x="244" y="60" width="197" height="68" rx="12" fill="#16394e" stroke="#89e1f4"/>
+ <text x="261" y="88" fill="#b2ebf8" font-size="11" letter-spacing="1.5">02 / DATABASE</text><text x="261" y="111" fill="#fff">SQL Server</text>
+ <rect x="458" y="60" width="197" height="68" rx="12" fill="#3b2648" stroke="#f8b4d6"/>
+ <text x="475" y="88" fill="#ffcfeb" font-size="11" letter-spacing="1.5">03 / WORKFLOW</text><text x="475" y="111" fill="#fff">Git &amp; GitHub</text>
+ <rect x="672" y="60" width="198" height="68" rx="12" fill="#252f4c" stroke="#a8b6ff"/>
+ <text x="689" y="88" fill="#c9d2ff" font-size="11" letter-spacing="1.5">04 / QUALITY</text><text x="689" y="111" fill="#fff">Testing</text>
+ </g>
+ </g>
+</svg>
