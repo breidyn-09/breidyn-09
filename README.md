@@ -20,6 +20,8 @@ Hi, I'm Bre! I'm exploring software development and data through the projects I 
 
 **Team LUNYDE | Collaborative project | Earth observation and climate data**
 
+🏆 **Best Global Connection — local event team award, NASA Space Apps Challenge 2026.**
+
 GEODEX makes climate trends easier to explore across the Caribbean, Central America and Mexico. The team's application covers 14 countries and 183 regions, bringing together Earth observation data from 2001–2025, statistical trend analysis and interactive maps.
 
 **My contributions:**
