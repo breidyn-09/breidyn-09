@@ -8,7 +8,7 @@ Hi, I'm Bre!.
 
  **Technical qualification in Computer Application Development** (Desarrollo de Aplicaciones Informáticas), secondary education.
 
--  Currently exploring: Python, databases and data engineering.
+-  Currently exploring: Python, databases and data engineering and a little of basic electronics... .
 - ✦ Interested in: software development, reproducible research and testing.
 -  My approach: build, learn, repeat.
 
