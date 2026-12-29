@@ -6,13 +6,17 @@
 
 Hi, I'm Bre! I'm exploring software development and data through the projects I build. I enjoy breaking complex problems into smaller questions, experimenting with different approaches and learning from the results.
 
+🎓 **Technical qualification in Computer Application Development** (Desarrollo de Aplicaciones Informáticas), secondary education.
+
 - 🌊 Currently exploring: Python, databases and data engineering.
 - ✦ Interested in: software development, reproducible research and testing.
 - 🪼 My approach: build, learn, repeat.
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="My toolkit: Python, SQL Server, Git and GitHub, testing." width="900">
+  <img src="./assets/stack.svg?v=2" alt="My toolkit: C#, Python, HTML, CSS, SQL Server, Git and testing." width="900">
 </p>
+
+**Programming:** C# and Python · **Web:** HTML and CSS · **Database:** SQL Server · **Workflow:** Git/GitHub and testing.
 
 ### ✧ Featured projects
 
