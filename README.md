@@ -4,7 +4,7 @@
 
 ### ✧ About me
 
-Hi, I'm Bre! I'm exploring software development and data through the projects I build. I enjoy breaking complex problems into smaller questions, experimenting with different approaches and learning from the results.
+Hi, I'm Bre!.
 
  **Technical qualification in Computer Application Development** (Desarrollo de Aplicaciones Informáticas), secondary education.
 
