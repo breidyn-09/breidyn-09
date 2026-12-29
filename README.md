@@ -14,14 +14,28 @@ Hi, I'm Bre! I'm exploring software development and data through the projects I 
   <img src="./assets/stack.svg" alt="My toolkit: Python, SQL Server, Git and GitHub, testing." width="900">
 </p>
 
-### ✧ Featured project
+### ✧ Featured projects
 
-| Project | What I'm building |
-| :--- | :--- |
-| 🪼 **[MarketResearch-Platform](https://github.com/breidyn-09/MarketResearch-Platform)** | An evolving Python and SQL Server platform for researching EUR/USD market behavior. Its published foundation includes market/economic data ingestion, time-aware storage and validation tests. |
+#### 🛰️ [GEODEX](https://github.com/lorenzoecastillodev/GEODEX) · NASA Space Apps Challenge 2026
+
+**Team LUNYDE | Collaborative project | Earth observation and climate data**
+
+GEODEX makes climate trends easier to explore across the Caribbean, Central America and Mexico. The team's application covers 14 countries and 183 regions, bringing together Earth observation data from 2001–2025, statistical trend analysis and interactive maps.
+
+**My contributions:**
+- Integrated the vegetation index (NDVI) into the Python backend and added historical vegetation datasets covering 2001–2025, including Central America and Mexico.
+- Adapted the analysis server to NASA POWER data and contributed support for river discharge analysis and country-level map filtering.
+
+[Live demo](https://lunyde.onrender.com/web/) · [Project repository](https://github.com/lorenzoecastillodev/GEODEX) · [My contribution history](https://github.com/lorenzoecastillodev/GEODEX/commits?author=breidyn-09)
+
+#### 🪼 [MarketResearch-Platform](https://github.com/breidyn-09/MarketResearch-Platform) · Independent project
+
+An evolving Python and SQL Server platform for researching EUR/USD market behavior. Its published foundation includes market/economic data ingestion, time-aware storage and validation tests.
 
 **Stack:** Python · SQL Server · MT5 · data ingestion · testing  
 **Status:** In development — data foundation implemented; broader analysis workflow still being built.
+
+[Explore the repository](https://github.com/breidyn-09/MarketResearch-Platform)
 
 ---
 
